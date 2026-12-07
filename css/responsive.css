@@ -1,0 +1,120 @@
+@media(max-width:850px) {
+  .categories {
+  grid-template-columns:repeat(2,minmax(0,1fr))
+}
+.bio {
+  display:block
+}
+.profile {
+  min-height:125px;
+  margin-top:1rem
+}
+.profile span {
+  font-size:5rem
+}
+.cover {
+  height:clamp(440px,70vw,600px)
+}
+
+}
+
+@media(max-width:720px) {
+  body {
+  width:calc(100% - 10px);
+  margin:5px auto
+}
+.menu-toggle {
+  display:block;
+  margin-left:auto;
+  background:none;
+  border:0;
+  padding:.9rem
+}
+#site-nav {
+  display:none
+}
+#site-nav.open {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center
+}
+.spread {
+  display:block
+}
+.panel {
+  border-bottom:4px solid var(--rule)
+}
+.bio {
+  display:grid
+}
+.cover {
+  height:clamp(395px,95vw,530px)
+}
+.byline {
+  top:9%
+}
+.cover h1 {
+  top:26%
+}
+.cameo {
+  inset:20% 24% 22%
+}
+.coverfoot {
+  align-items:center;
+  gap:.75rem
+}
+.coverfoot div {
+  max-width:55%
+}
+.coverfoot small,.coverfoot .button {
+  font-size:.64rem
+}
+.coverfoot p {
+  font-size:.88rem
+}
+.archive-grid {
+  grid-template-columns:repeat(2,minmax(0,1fr))
+}
+.categories {
+  grid-template-columns:repeat(3,minmax(0,1fr))
+}
+.article {
+  padding:18px
+}
+.entry {
+  padding:.7rem
+}
+.stages {
+  display:block
+}
+#journal .body-copy {
+  columns:1
+}
+
+}
+
+@media(max-width:420px) {
+  .categories {
+  grid-template-columns:repeat(2,minmax(0,1fr))
+}
+.bio {
+  grid-template-columns:1.4fr 1fr
+}
+.profile small {
+  font-size:.56rem
+}
+.cameo small {
+  font-size:.48rem
+}
+
+}
+
+
+@media (max-width: 720px) {
+  .week-index {
+    grid-template-columns: repeat(15, 42px);
+    overflow-x: auto;
+    padding-bottom: 8px;
+    gap: 6px;
+  }
+}
