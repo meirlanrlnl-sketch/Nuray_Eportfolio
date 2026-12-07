@@ -363,6 +363,8 @@ async function renderFinal() {
     )
     .join('');
   if (video.available) $('#screen-caption').textContent = 'Final project screening';
+  $('#screening-room').innerHTML = video.html;
+  hydrateMedia($('#screening-room'));
   const facts = [
     ['Target learners', f.targetLearners],
     ['CEFR level', f.cefr],
@@ -377,7 +379,6 @@ async function renderFinal() {
     ) +
     facts.map(([title, value]) => block(title, paragraph(value))).join('') +
     block('Creative process', paragraph(f.process)) + block('Tools used', tags(f.tools)) + block('Learning objectives', list(f.objectives)) +
-    block('Project video', video.html, 'screening-room') +
     block(
       'Project documentation',
       (f.finalScript ? '<h3>Final script</h3>' + paragraph(f.finalScript) : '') + docs.html,

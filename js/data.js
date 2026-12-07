@@ -390,7 +390,13 @@ const portfolioData = {
   "finalProject": {
     "title": "",
     "description": "",
-    "videos": [],
+    "videos": [
+      {
+        "type": "mp4",
+        "title": "Final Digital Story",
+        "src": "assets/videos/final-project.mp4"
+      }
+    ],
     "files": [],
     "storyboard": [],
     "objectives": [],
